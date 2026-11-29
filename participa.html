@@ -2,10 +2,11 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081540">
-<meta name="description" content="Súmate al propósito de COINDI a través de donaciones, voluntariado, alianzas, cooperación y participación comunitaria.">
+<meta name="description" content="Súmate al propósito de COINDI mediante donaciones, voluntariado, alianzas, cooperación y participación comunitaria.">
 
 <title>Participa | Corporación Insular Digital</title>
 
@@ -33,7 +34,9 @@
   --body: Inter, Arial, sans-serif;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 html {
   scroll-behavior: smooth;
@@ -47,11 +50,19 @@ body {
   background: white;
 }
 
-img { display: block; max-width: 100%; }
+img {
+  display: block;
+  max-width: 100%;
+}
 
-a { color: inherit; text-decoration: none; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-button { font: inherit; }
+button {
+  font: inherit;
+}
 
 a:focus-visible,
 button:focus-visible {
@@ -59,7 +70,9 @@ button:focus-visible {
   outline-offset: 4px;
 }
 
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, p {
+  margin: 0;
+}
 
 h1, h2, h3 {
   font-family: var(--heading);
@@ -78,7 +91,9 @@ h3 {
   color: var(--navy);
 }
 
-p { margin: 0 0 16px; }
+p {
+  margin: 0 0 16px;
+}
 
 .wrap {
   width: min(1200px, calc(100% - 48px));
@@ -94,7 +109,9 @@ p { margin: 0 0 16px; }
   padding: 12px;
 }
 
-.skip:focus { top: 10px; }
+.skip:focus {
+  top: 10px;
+}
 
 /* ENCABEZADO */
 
@@ -128,7 +145,9 @@ header {
   font-weight: 700;
 }
 
-.menu a:not(.btn) { position: relative; }
+.menu a:not(.btn) {
+  position: relative;
+}
 
 .menu a:not(.btn)::after {
   content: '';
@@ -147,7 +166,9 @@ header {
   transform: scaleX(1);
 }
 
-.menu a[aria-current] { color: var(--primary); }
+.menu a[aria-current] {
+  color: var(--primary);
+}
 
 .toggle {
   display: none;
@@ -159,7 +180,7 @@ header {
   cursor: pointer;
 }
 
-/* BOTONES Y COMPONENTES */
+/* BOTONES */
 
 .btn {
   display: inline-flex;
@@ -175,18 +196,26 @@ header {
   text-align: center;
 }
 
-.btn:hover { transform: translateY(-2px); }
+.btn:hover {
+  transform: translateY(-2px);
+}
 
 .yellow {
   background: var(--yellow);
   color: var(--navy);
 }
 
-.yellow:hover { background: #ffd35c; }
+.yellow:hover {
+  background: #ffd35c;
+}
 
 .dark {
   background: var(--primary);
   color: white;
+}
+
+.dark:hover {
+  background: #123568;
 }
 
 .white-outline {
@@ -194,7 +223,9 @@ header {
   color: white;
 }
 
-.white-outline:hover { background: #ffffff18; }
+.white-outline:hover {
+  background: #ffffff18;
+}
 
 .actions {
   display: flex;
@@ -247,7 +278,9 @@ svg.line-icon {
   padding-block: clamp(48px, 6vw, 80px);
 }
 
-.light { background: var(--light); }
+.light {
+  background: var(--light);
+}
 
 .split,
 .grid2 {
@@ -256,9 +289,13 @@ svg.line-icon {
   gap: clamp(24px, 5vw, 64px);
 }
 
-.split { align-items: center; }
+.split {
+  align-items: center;
+}
 
-.grid2 { gap: 24px; }
+.grid2 {
+  gap: 24px;
+}
 
 .intro {
   max-width: 850px;
@@ -329,9 +366,13 @@ main > .hero > .wrap {
   padding: 76px 0;
 }
 
-.hero-copy > * { max-width: 100%; }
+.hero-copy > * {
+  max-width: 100%;
+}
 
-.hero .eyebrow { color: #b9e2ff; }
+.hero .eyebrow {
+  color: #b9e2ff;
+}
 
 .hero h1 {
   font-size: clamp(2.25rem, 5vw, 4.5rem);
@@ -349,12 +390,6 @@ main > .hero > .wrap {
 .hero p {
   max-width: 590px;
   color: white;
-}
-
-.hero .actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
 }
 
 /* FORMAS DE PARTICIPACIÓN */
@@ -376,7 +411,7 @@ main > .hero > .wrap {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  scroll-margin-top: 110px;
+  scroll-margin-top: 12px;
 }
 
 .participa-card:nth-child(2n) {
@@ -389,17 +424,17 @@ main > .hero > .wrap {
   color: #005e9b;
 }
 
-.participa-card h3 { margin: 14px 0 10px; }
+.participa-card h3 {
+  margin: 14px 0 10px;
+}
 
-.participa-card p { color: var(--muted); }
+.participa-card p {
+  color: var(--muted);
+}
 
 .participa-card .link {
   margin-top: auto;
   padding-top: 12px;
-}
-
-.participa-card a:focus-visible {
-  outline: 2px solid var(--blue);
 }
 
 .participa-links {
@@ -440,7 +475,9 @@ main > .hero > .wrap {
 }
 
 .aporte-card h3,
-.aporte-card p { margin: 0; }
+.aporte-card p {
+  margin: 0;
+}
 
 .aporte-card .link {
   margin-top: auto;
@@ -487,7 +524,9 @@ main > .hero > .wrap {
 
 /* PROCESO DE VINCULACIÓN */
 
-.participa-proceso { padding-bottom: 32px; }
+.participa-proceso {
+  padding-bottom: 32px;
+}
 
 .participa-num {
   font: 800 1.3rem var(--heading);
@@ -505,7 +544,9 @@ main > .hero > .wrap {
   padding: 22px 0 0;
 }
 
-.participa-steps h3 { margin: 12px 0; }
+.participa-steps h3 {
+  margin: 12px 0;
+}
 
 .participa-steps article p {
   color: var(--muted);
@@ -514,7 +555,9 @@ main > .hero > .wrap {
 
 /* LLAMADO A LA ACCIÓN */
 
-.call { padding-top: 12px; }
+.call {
+  padding-top: 12px;
+}
 
 .call .wrap {
   position: relative;
@@ -540,11 +583,13 @@ main > .hero > .wrap {
   pointer-events: none;
 }
 
-.call h2 { color: white; }
+.call h2 {
+  color: white;
+}
 
-.call .eyebrow { color: var(--yellow); }
-
-.call .actions { justify-content: flex-start; }
+.call .eyebrow {
+  color: var(--yellow);
+}
 
 /* PIE DE PÁGINA */
 
@@ -580,9 +625,13 @@ footer h3 {
   gap: 8px;
 }
 
-footer a { overflow-wrap: anywhere; }
+footer a {
+  overflow-wrap: anywhere;
+}
 
-footer a:hover { color: var(--yellow); }
+footer a:hover {
+  color: var(--yellow);
+}
 
 .legal {
   border-top: 1px solid #ffffff20;
@@ -627,14 +676,18 @@ footer a:hover { color: var(--yellow); }
 
 @media (max-width: 850px) {
 
-  .nav { min-height: 72px; }
+  .nav {
+    min-height: 72px;
+  }
 
   .brand img {
     width: 150px;
     height: 55px;
   }
 
-  .split { gap: 28px; }
+  .split {
+    gap: 28px;
+  }
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -667,7 +720,9 @@ footer a:hover { color: var(--yellow); }
     object-fit: contain;
   }
 
-  .js header .toggle { display: none; }
+  .js header .toggle {
+    display: none;
+  }
 
   header .menu,
   .js header .menu,
@@ -686,26 +741,42 @@ footer a:hover { color: var(--yellow); }
     white-space: nowrap;
   }
 
-  header .menu a:not(.btn) { padding: 4px 0; }
+  header .menu a:not(.btn) {
+    padding: 4px 0;
+  }
 
-  header .menu .btn { padding-inline: 12px; }
+  header .menu .btn {
+    padding-inline: 12px;
+  }
 
 }
 
 @media (max-width: 600px) {
 
-  .wrap { width: calc(100% - 36px); }
+  html {
+    scroll-padding-top: 88px;
+  }
+
+  .wrap {
+    width: calc(100% - 36px);
+  }
 
   .nav {
     gap: 12px;
     flex-wrap: wrap;
   }
 
-  .js .nav { flex-wrap: nowrap; }
+  .js .nav {
+    flex-wrap: nowrap;
+  }
 
-  .menu { flex-wrap: wrap; }
+  .menu {
+    flex-wrap: wrap;
+  }
 
-  .js .toggle { display: block; }
+  .js .toggle {
+    display: block;
+  }
 
   .js .menu {
     display: none;
@@ -720,9 +791,13 @@ footer a:hover { color: var(--yellow); }
     align-items: stretch;
   }
 
-  .js .menu.open { display: flex; }
+  .js .menu.open {
+    display: flex;
+  }
 
-  .menu a:not(.btn) { padding: 8px 0; }
+  .menu a:not(.btn) {
+    padding: 8px 0;
+  }
 
   .split,
   .grid2,
@@ -736,7 +811,9 @@ footer a:hover { color: var(--yellow); }
     width: calc(100% - 36px);
   }
 
-  .hero-copy { padding: 48px 0; }
+  .hero-copy {
+    padding: 48px 0;
+  }
 
   .hero h1 {
     font-size: clamp(2rem, 8.4vw, 3rem);
@@ -760,11 +837,17 @@ footer a:hover { color: var(--yellow); }
     padding: 24px;
   }
 
-  .participa-proceso { padding-bottom: 26px; }
+  .participa-proceso {
+    padding-bottom: 26px;
+  }
 
-  .call .wrap { padding: 30px 24px; }
+  .call .wrap {
+    padding: 30px 24px;
+  }
 
-  .call .actions { margin-top: 0; }
+  .call .actions {
+    margin-top: 0;
+  }
 
   .footer-grid > div:first-child {
     grid-column: auto;
@@ -774,7 +857,9 @@ footer a:hover { color: var(--yellow); }
 
 @media (prefers-reduced-motion: reduce) {
 
-  html { scroll-behavior: auto; }
+  html {
+    scroll-behavior: auto;
+  }
 
   *,
   *::before,
@@ -822,7 +907,7 @@ footer a:hover { color: var(--yellow); }
       <a href="servicios.html">Servicios</a>
 
       <a class="btn yellow"
-         href="participa.html"
+         href="participa.html#formas"
          aria-current="page">
         Participa
       </a>
@@ -1035,7 +1120,8 @@ footer a:hover { color: var(--yellow); }
 
           </a>
 
-          <a class="link link-secondary" href="programas.html">
+          <a class="link link-secondary"
+             href="programas.html">
 
             Conoce nuestros programas →
 
@@ -1050,7 +1136,7 @@ footer a:hover { color: var(--yellow); }
 
 </section>
 
-<!-- DONACIONES -->
+<!-- DONACIONES Y APORTES SOLIDARIOS -->
 
 <section class="section participa-donaciones"
          id="donaciones"
@@ -1073,6 +1159,25 @@ footer a:hover { color: var(--yellow); }
         de inclusión digital, comunicación y creación audiovisual
         en nuestras comunidades.
       </p>
+
+      <p>
+        Registra tu intención de aportar recursos económicos
+        o en especie. Este registro no implica un pago
+        ni garantiza la aceptación del aporte.
+      </p>
+
+      <div class="actions">
+
+        <a class="btn dark"
+           href="https://docs.google.com/forms/d/e/1FAIpQLScl2UtBRUw4SBjjpQuuDnCIEmHEFo80oIFWvxKF04j54Z4IMg/viewform?usp=header"
+           target="_blank"
+           rel="noopener noreferrer">
+
+          Registrar intención de donación
+
+        </a>
+
+      </div>
 
     </div>
 
@@ -1098,7 +1203,9 @@ footer a:hover { color: var(--yellow); }
         </p>
 
         <a class="link"
-           href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20conocer%20los%20canales%20oficiales%20para%20realizar%20una%20donaci%C3%B3n.">
+           href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20conocer%20los%20canales%20oficiales%20para%20realizar%20una%20donaci%C3%B3n."
+           target="_blank"
+           rel="noopener noreferrer">
 
           Consultar canales de donación →
 
@@ -1127,7 +1234,9 @@ footer a:hover { color: var(--yellow); }
         </p>
 
         <a class="link"
-           href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20realizar%20una%20donaci%C3%B3n%20en%20especie.">
+           href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20realizar%20una%20donaci%C3%B3n%20en%20especie."
+           target="_blank"
+           rel="noopener noreferrer">
 
           Coordinar una donación en especie →
 
@@ -1256,14 +1365,12 @@ footer a:hover { color: var(--yellow); }
         <h3>Articulemos acciones</h3>
 
         <p>
-          Revisamos las posibilidades y acordamos
-          los siguientes pasos.
+          Revisamos las posibilidades y acordamos los siguientes pasos.
         </p>
 
       </article>
 
     </div>
-
   </div>
 
 </section>
@@ -1287,10 +1394,9 @@ footer a:hover { color: var(--yellow); }
 
     <div class="actions">
 
-      <a class="btn yellow"
-         href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20conocer%20c%C3%B3mo%20participar%20en%20la%20Corporaci%C3%B3n.">
+      <a class="btn yellow" href="#formas">
 
-        Hablemos por WhatsApp
+        Elige cómo participar
 
       </a>
 
@@ -1429,13 +1535,13 @@ footer a:hover { color: var(--yellow); }
           <a href="INSU.html">INSU</a>
           <a href="index.html#impacto">Experiencias y avances</a>
           <a href="servicios.html">Servicios</a>
-          <a href="participa.html">Participa</a>
+          <a href="participa.html#formas">Participa</a>
 
         </nav>
 
       </div>
 
-      <!-- CONTACTO -->
+      <!-- CONTACTO INSTITUCIONAL -->
 
       <div>
 
@@ -1448,7 +1554,9 @@ footer a:hover { color: var(--yellow); }
         </p>
 
         <p>
-          <a href="https://wa.me/573215978125">
+          <a href="https://wa.me/573215978125"
+             target="_blank"
+             rel="noopener noreferrer">
             WhatsApp
           </a>
         </p>
@@ -1476,6 +1584,8 @@ footer a:hover { color: var(--yellow); }
 <!-- JAVASCRIPT -->
 
 <script>
+
+document.documentElement.classList.add('js');
 
 const boton = document.getElementById('boton-menu');
 const menu = document.getElementById('menu-principal');
@@ -1516,7 +1626,9 @@ document.addEventListener('click', e => {
     !menu.contains(e.target) &&
     !boton.contains(e.target)
   ) {
+
     abrir(false);
+
   }
 
 });
@@ -1540,8 +1652,6 @@ window.matchMedia('(max-width:600px)')
 
 document.getElementById('anio').textContent =
   new Date().getFullYear();
-
-document.documentElement.classList.add('js');
 
 </script>
 
