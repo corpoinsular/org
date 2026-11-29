@@ -1,0 +1,1669 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#081540">
+<meta name="robots" content="noindex">
+
+<meta name="description" content="Política de tratamiento y protección de datos personales de la Corporación Insular Digital - COINDI.">
+
+<title>Política de privacidad | Corporación Insular Digital</title>
+
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link href="style.css?v=20261128-2" rel="stylesheet">
+
+<style>
+
+.privacy-page {
+  --privacy-navy: #081540;
+  --privacy-blue: #008BE0;
+  --privacy-yellow: #FFBE16;
+  --privacy-light: #F3F8FA;
+}
+
+/* PORTADA */
+
+.privacy-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg,#081540,#102A60);
+  border-bottom: 4px solid #FFBE16;
+  color: #FFFFFF;
+  padding: clamp(48px,7vw,85px) 0;
+}
+
+.privacy-hero::after {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border: 45px solid rgba(0,139,224,.13);
+  border-radius: 50%;
+  right: -120px;
+  bottom: -200px;
+  pointer-events: none;
+}
+
+.privacy-hero .eyebrow {
+  color: #FFBE16;
+}
+
+.privacy-hero h1 {
+  color: #FFFFFF;
+  font-family: Montserrat,Arial,sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem,4.5vw,3.7rem);
+  line-height: 1.15;
+  max-width: 900px;
+  margin: 15px 0 20px;
+}
+
+.privacy-hero h1 span {
+  color: #FFBE16;
+}
+
+.privacy-hero p {
+  color: #E0E8F4;
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+.privacy-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.privacy-meta span {
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,.25);
+  padding: 7px 13px;
+  border-radius: 5px;
+  color: #FFFFFF;
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+/* AVISO DE BORRADOR */
+
+.privacy-draft {
+  background: #FFF8E2;
+  border-left: 4px solid #FFBE16;
+  padding: 18px 22px;
+  border-radius: 5px;
+  color: #6D531B;
+  font-size: .9rem;
+  line-height: 1.65;
+  margin-bottom: 30px;
+}
+
+/* DISTRIBUCIÓN PRINCIPAL */
+
+.privacy-layout {
+  display: grid;
+  grid-template-columns: 290px minmax(0,1fr);
+  gap: 42px;
+  align-items: start;
+}
+
+/* ÍNDICE */
+
+.privacy-index {
+  background: #F3F8FA;
+  border: 1px solid #DCE3ED;
+  padding: 24px;
+  border-radius: 12px;
+  position: sticky;
+  top: 105px;
+  max-height: calc(100vh - 135px);
+  overflow-y: auto;
+}
+
+.privacy-index h2 {
+  color: #081540;
+  font-size: 1rem;
+  margin: 0 0 18px;
+}
+
+.privacy-index nav {
+  display: grid;
+  gap: 4px;
+}
+
+.privacy-index a {
+  color: #526078;
+  text-decoration: none;
+  font-size: .82rem;
+  line-height: 1.5;
+  padding: 8px 10px;
+  border-left: 2px solid transparent;
+  transition: background .2s,color .2s;
+}
+
+.privacy-index a:hover,
+.privacy-index a:focus-visible {
+  color: #005E9B;
+  background: #FFFFFF;
+  border-left-color: #008BE0;
+}
+
+/* CONTENIDO */
+
+.privacy-content {
+  min-width: 0;
+}
+
+.policy-block {
+  padding: 0 0 28px;
+  margin: 0 0 28px;
+  border-bottom: 1px solid #DCE3ED;
+  scroll-margin-top: 110px;
+}
+
+.policy-block h2 {
+  color: #081540;
+  font-family: Montserrat,Arial,sans-serif;
+  font-size: clamp(1.15rem,2vw,1.5rem);
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 16px;
+}
+
+.policy-block h3 {
+  color: #005E9B;
+  font-size: 1.02rem;
+  font-weight: 700;
+  margin: 23px 0 10px;
+}
+
+.policy-block p,
+.policy-block li {
+  color: #526078;
+  font-size: .97rem;
+  line-height: 1.85;
+}
+
+.policy-block p {
+  margin: 0 0 14px;
+}
+
+.policy-block ul {
+  padding-left: 24px;
+  margin: 12px 0 18px;
+}
+
+.policy-block li {
+  padding: 3px 0;
+}
+
+.policy-block strong {
+  color: #081540;
+}
+
+.policy-block a {
+  color: #005E9B;
+  overflow-wrap: anywhere;
+}
+
+/* IDENTIFICACIÓN INSTITUCIONAL */
+
+.responsible-data {
+  background: #F3F8FA;
+  border: 1px solid #DCE3ED;
+  border-left: 4px solid #008BE0;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.responsible-data p {
+  margin: 0 0 9px;
+  overflow-wrap: anywhere;
+}
+
+.responsible-data p:last-child {
+  margin-bottom: 0;
+}
+
+/* PLAZOS */
+
+.privacy-deadlines {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.deadline-card {
+  background: #F3F8FA;
+  border: 1px solid #DCE3ED;
+  border-top: 3px solid #008BE0;
+  padding: 23px;
+  border-radius: 9px;
+}
+
+.deadline-card:nth-child(2) {
+  border-top-color: #FFBE16;
+}
+
+.deadline-card strong {
+  display: block;
+  color: #081540;
+  font-family: Montserrat,Arial,sans-serif;
+  font-size: 1.9rem;
+  margin: 8px 0;
+}
+
+.deadline-card h3 {
+  margin: 0;
+  color: #081540;
+}
+
+.deadline-card p {
+  margin: 0;
+  font-size: .86rem;
+}
+
+/* CONTACTO */
+
+.privacy-contact {
+  position: relative;
+  background: #081540;
+  padding: clamp(25px,4vw,45px);
+  color: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 30px;
+}
+
+.privacy-contact h2 {
+  color: #FFFFFF;
+  margin: 10px 0 16px;
+}
+
+.privacy-contact .eyebrow {
+  color: #FFBE16;
+}
+
+.privacy-contact p {
+  color: #D9E7F0;
+  line-height: 1.75;
+}
+
+.privacy-contact .actions {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.privacy-contact a {
+  overflow-wrap: anywhere;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+
+  .privacy-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .privacy-index {
+    position: relative;
+    top: auto;
+    max-height: none;
+  }
+
+  .privacy-index nav {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+}
+
+@media(max-width:600px) {
+
+  .privacy-hero {
+    padding: 42px 0;
+  }
+
+  .privacy-index {
+    padding: 18px;
+  }
+
+  .privacy-index nav {
+    grid-template-columns: 1fr;
+  }
+
+  .privacy-deadlines {
+    grid-template-columns: 1fr;
+  }
+
+  .responsible-data {
+    padding: 17px;
+  }
+
+  .privacy-contact .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+}
+
+@media print {
+
+  header,
+  footer,
+  .privacy-index,
+  .privacy-contact,
+  .skip {
+    display: none !important;
+  }
+
+  .privacy-layout {
+    display: block;
+  }
+
+  .privacy-hero {
+    background: #FFFFFF;
+    color: #000000;
+    padding: 20px 0;
+  }
+
+  .privacy-hero h1,
+  .privacy-hero h1 span,
+  .privacy-hero p,
+  .privacy-hero .eyebrow,
+  .privacy-meta span {
+    color: #000000;
+  }
+
+  .policy-block h2,
+  .policy-block h3 {
+    break-after: avoid;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body class="privacy-page">
+
+<a class="skip" href="#contenido">
+  Saltar al contenido
+</a>
+
+<!-- ENCABEZADO INSTITUCIONAL -->
+
+<header>
+
+  <div class="wrap nav">
+
+    <a class="brand" href="index.html">
+      <img
+        src="assets/logo-coindi-claro.png"
+        alt="Corporación Insular Digital">
+    </a>
+
+    <button
+      class="toggle"
+      id="boton-menu"
+      type="button"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="menu-principal">
+      ☰
+    </button>
+
+    <nav
+      class="menu"
+      id="menu-principal"
+      aria-label="Navegación principal">
+
+      <a href="index.html">Inicio</a>
+      <a href="conocenos.html">Conócenos</a>
+      <a href="programas.html">Programas</a>
+      <a href="INSU.html">INSU</a>
+      <a href="servicios.html">Servicios</a>
+
+      <a class="btn yellow" href="participa.html#formas">
+        Participa
+      </a>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<main id="contenido">
+
+<!-- PORTADA -->
+
+<section class="privacy-hero">
+
+  <div class="wrap">
+
+    <div class="eyebrow">
+      Transparencia y responsabilidad institucional
+    </div>
+
+    <h1>
+      Política de tratamiento y
+      <span>protección de datos personales.</span>
+    </h1>
+
+    <p>
+      Reconocemos la importancia de proteger la
+      información personal de quienes hacen parte
+      de nuestros programas, proyectos, servicios
+      y procesos comunitarios.
+    </p>
+
+    <div class="privacy-meta">
+
+      <span>COINDI-POL-001</span>
+      <span>Versión 01</span>
+      <span>Ley 1581 de 2012</span>
+      <span>Decreto 1074 de 2015</span>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DOCUMENTO -->
+
+<section class="section">
+
+  <div class="wrap">
+
+    <!-- RETIRAR ESTE AVISO ÚNICAMENTE DESPUÉS
+         DE LA APROBACIÓN FORMAL -->
+
+    <div class="privacy-draft">
+
+      <strong>Documento en revisión.</strong>
+
+      Esta versión corresponde a un borrador
+      pendiente de aprobación institucional.
+      Su fecha de entrada en vigencia aún
+      no ha sido establecida.
+
+    </div>
+
+    <div class="privacy-layout">
+
+      <!-- ÍNDICE -->
+
+      <aside class="privacy-index">
+
+        <h2>Contenido de la política</h2>
+
+        <nav aria-label="Índice de la política">
+
+          <a href="#presentacion">01. Presentación</a>
+          <a href="#responsable">02. Responsable</a>
+          <a href="#normativa">03. Marco normativo</a>
+          <a href="#objetivo">04. Objetivo</a>
+          <a href="#alcance">05. Alcance</a>
+          <a href="#principios">06. Principios</a>
+          <a href="#datos">07. Datos personales</a>
+          <a href="#finalidades">08. Finalidades</a>
+          <a href="#autorizacion">09. Autorización</a>
+          <a href="#derechos">10. Derechos de los titulares</a>
+          <a href="#sensibles">11. Datos sensibles</a>
+          <a href="#menores">12. Protección de menores</a>
+          <a href="#imagen">13. Imagen y voz</a>
+          <a href="#seguridad">14. Almacenamiento y seguridad</a>
+          <a href="#terceros">15. Comunicación a terceros</a>
+          <a href="#consultas">16. Consultas y reclamos</a>
+          <a href="#conservacion">17. Conservación de datos</a>
+          <a href="#responsabilidad">18. Responsabilidad institucional</a>
+          <a href="#modificaciones">19. Modificaciones</a>
+          <a href="#vigencia">20. Vigencia</a>
+
+        </nav>
+
+      </aside>
+
+      <article class="privacy-content">
+
+        <!-- 01 -->
+
+        <section class="policy-block" id="presentacion">
+
+          <h2>1. Presentación</h2>
+
+          <p>
+            La Corporación Insular Digital (COINDI),
+            en cumplimiento de su compromiso con la
+            transparencia, la responsabilidad institucional
+            y el respeto por la dignidad humana,
+            establece la presente política para orientar
+            el tratamiento y la protección de los datos
+            personales recopilados durante el desarrollo
+            de sus actividades.
+          </p>
+
+          <p>
+            La Corporación reconoce la importancia
+            de garantizar la privacidad de las personas
+            que participan en sus programas, proyectos,
+            servicios e iniciativas comunitarias.
+          </p>
+
+        </section>
+
+        <!-- 02 -->
+
+        <section class="policy-block" id="responsable">
+
+          <h2>2. Identificación del responsable</h2>
+
+          <div class="responsible-data">
+
+            <p>
+              <strong>Razón social:</strong>
+              Corporación Insular Digital.
+            </p>
+
+            <p>
+              <strong>Sigla:</strong> COINDI.
+            </p>
+
+            <p>
+              <strong>NIT:</strong> 902.057.627-5.
+            </p>
+
+            <p>
+              <strong>Naturaleza jurídica:</strong>
+              Entidad sin ánimo de lucro.
+            </p>
+
+            <p>
+              <strong>Dirección:</strong>
+              Bocachica, Cartagena de Indias,
+              Bolívar, Colombia.
+            </p>
+
+            <p>
+              <strong>Correo electrónico:</strong>
+
+              <a href="mailto:corpoindicomunicaciones@gmail.com">
+                corpoindicomunicaciones@gmail.com
+              </a>
+            </p>
+
+            <p>
+              <strong>Teléfono:</strong>
+
+              <a href="tel:+573215978125">
+                (+57) 321 597 8125
+              </a>
+            </p>
+
+            <p>
+              <strong>Sitio web:</strong>
+
+              <a href="index.html">
+                corpoinsular.github.io/org/
+              </a>
+            </p>
+
+            <p>
+              <strong>Área de atención propuesta:</strong>
+              Presidencia o persona formalmente designada.
+            </p>
+
+          </div>
+
+        </section>
+
+        <!-- 03 -->
+
+        <section class="policy-block" id="normativa">
+
+          <h2>3. Marco normativo</h2>
+
+          <p>
+            La presente política se fundamenta en:
+          </p>
+
+          <ul>
+
+            <li>
+              Constitución Política de Colombia,
+              artículo 15.
+            </li>
+
+            <li>
+              Ley Estatutaria 1581 de 2012.
+            </li>
+
+            <li>
+              Decreto Único Reglamentario 1074 de 2015.
+            </li>
+
+            <li>
+              Demás disposiciones aplicables
+              en materia de protección de datos personales.
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!-- 04 -->
+
+        <section class="policy-block" id="objetivo">
+
+          <h2>4. Objetivo</h2>
+
+          <p>
+            Establecer los principios, responsabilidades,
+            procedimientos y mecanismos que permitan
+            garantizar un tratamiento adecuado de los datos
+            personales bajo responsabilidad de la Corporación.
+          </p>
+
+        </section>
+
+        <!-- 05 -->
+
+        <section class="policy-block" id="alcance">
+
+          <h2>5. Alcance</h2>
+
+          <p>
+            Esta política comprende los datos personales
+            tratados por COINDI mediante documentos físicos,
+            formularios digitales, correo electrónico,
+            WhatsApp, registros audiovisuales, plataformas
+            tecnológicas y demás canales institucionales.
+          </p>
+
+          <p>
+            Aplica a integrantes de la Corporación,
+            colaboradores, voluntarios, beneficiarios,
+            representantes de organizaciones, donantes,
+            proveedores, clientes y demás personas
+            vinculadas a sus actividades.
+          </p>
+
+        </section>
+
+        <!-- 06 -->
+
+        <section class="policy-block" id="principios">
+
+          <h2>6. Principios del tratamiento</h2>
+
+          <p>
+            La Corporación orientará sus actuaciones
+            bajo los siguientes principios:
+          </p>
+
+          <ul>
+            <li>Legalidad.</li>
+            <li>Finalidad.</li>
+            <li>Libertad.</li>
+            <li>Veracidad y calidad.</li>
+            <li>Transparencia.</li>
+            <li>Acceso y circulación restringida.</li>
+            <li>Seguridad.</li>
+            <li>Confidencialidad.</li>
+          </ul>
+
+          <p>
+            La información será utilizada exclusivamente
+            para las finalidades legítimas informadas
+            al titular, dentro de los límites establecidos
+            por la normativa aplicable.
+          </p>
+
+        </section>
+
+        <!-- 07 -->
+
+        <section class="policy-block" id="datos">
+
+          <h2>7. Datos personales objeto de tratamiento</h2>
+
+          <p>
+            Según las necesidades de cada proceso,
+            la Corporación podrá recopilar:
+          </p>
+
+          <ul>
+
+            <li>Nombres y apellidos.</li>
+
+            <li>
+              Información de identificación,
+              cuando sea necesaria.
+            </li>
+
+            <li>Teléfono y correo electrónico.</li>
+
+            <li>
+              Municipio, corregimiento
+              o comunidad de residencia.
+            </li>
+
+            <li>
+              Información educativa, ocupacional
+              o profesional pertinente.
+            </li>
+
+            <li>
+              Información relacionada con programas,
+              voluntariado, donaciones y servicios.
+            </li>
+
+            <li>
+              Registros de participación
+              en actividades institucionales.
+            </li>
+
+            <li>
+              Fotografías, videos y registros de voz
+              debidamente autorizados, cuando corresponda.
+            </li>
+
+            <li>
+              Información contractual, administrativa
+              y financiera necesaria para el cumplimiento
+              de obligaciones institucionales.
+            </li>
+
+          </ul>
+
+          <p>
+            La recolección se limitará a los datos
+            pertinentes para cada finalidad.
+          </p>
+
+        </section>
+
+        <!-- 08 -->
+
+        <section class="policy-block" id="finalidades">
+
+          <h2>8. Finalidades del tratamiento</h2>
+
+          <h3>8.1. Programas sociales</h3>
+
+          <p>
+            Gestionar inscripciones, convocatorias,
+            caracterización de participantes, asistencia,
+            desarrollo de actividades, seguimiento y evaluación
+            de programas como Conecta Insular y Crea Cine Insular.
+          </p>
+
+          <h3>8.2. Voluntariado</h3>
+
+          <p>
+            Identificar perfiles, conocimientos,
+            habilidades y disponibilidad; coordinar
+            actividades y gestionar la vinculación
+            de voluntarios.
+          </p>
+
+          <h3>8.3. Alianzas y cooperación</h3>
+
+          <p>
+            Atender propuestas, establecer comunicaciones
+            institucionales, explorar posibilidades
+            de colaboración y gestionar acuerdos
+            o iniciativas conjuntas.
+          </p>
+
+          <h3>8.4. Donaciones</h3>
+
+          <p>
+            Atender intenciones de donación, coordinar
+            la recepción de recursos económicos o en especie,
+            gestionar soportes y dar cumplimiento
+            a las obligaciones administrativas,
+            contables y legales correspondientes.
+          </p>
+
+          <h3>8.5. Servicios especializados</h3>
+
+          <p>
+            Atender solicitudes de información,
+            elaborar cotizaciones, gestionar relaciones
+            comerciales, ejecutar servicios contratados
+            y realizar seguimiento a los proyectos.
+          </p>
+
+          <h3>8.6. Comunicación comunitaria y audiovisual</h3>
+
+          <p>
+            Gestionar actividades de comunicación,
+            producción audiovisual, documentación
+            de experiencias, memoria territorial
+            y contenidos institucionales, respetando
+            las autorizaciones correspondientes
+            y las garantías constitucionales aplicables
+            a la actividad periodística.
+          </p>
+
+          <h3>8.7. Gestión institucional</h3>
+
+          <p>
+            Administrar los procesos internos,
+            atender solicitudes, gestionar documentos,
+            cumplir obligaciones legales y elaborar
+            informes de seguimiento e impacto.
+          </p>
+
+          <p>
+            La difusión de información promocional
+            no relacionada con la solicitud original
+            requerirá la autorización correspondiente.
+          </p>
+
+        </section>
+
+        <!-- 09 -->
+
+        <section class="policy-block" id="autorizacion">
+
+          <h2>9. Autorización del titular</h2>
+
+          <p>
+            COINDI solicitará la autorización del titular
+            antes de la recolección de sus datos
+            o al momento de realizarla, salvo las
+            excepciones previstas legalmente.
+          </p>
+
+          <p>
+            La autorización podrá obtenerse mediante
+            formatos físicos, formularios electrónicos
+            u otros mecanismos que permitan demostrar
+            el consentimiento informado.
+          </p>
+
+          <p>
+            La Corporación conservará evidencia
+            de las autorizaciones obtenidas.
+          </p>
+
+        </section>
+
+        <!-- 10 -->
+
+        <section class="policy-block" id="derechos">
+
+          <h2>10. Derechos de los titulares</h2>
+
+          <p>
+            Las personas cuyos datos sean tratados
+            por la Corporación podrán:
+          </p>
+
+          <ul>
+
+            <li>
+              Consultar gratuitamente su información personal.
+            </li>
+
+            <li>
+              Solicitar su actualización,
+              corrección o rectificación.
+            </li>
+
+            <li>
+              Solicitar evidencia de la autorización
+              otorgada, cuando corresponda.
+            </li>
+
+            <li>
+              Conocer el uso que se ha dado a sus datos.
+            </li>
+
+            <li>
+              Solicitar la eliminación de información
+              o retirar su consentimiento,
+              dentro de los límites legales.
+            </li>
+
+            <li>
+              Presentar quejas ante la Superintendencia
+              de Industria y Comercio, previo cumplimiento
+              del trámite correspondiente ante la Corporación.
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!-- 11 -->
+
+        <section class="policy-block" id="sensibles">
+
+          <h2>11. Tratamiento de datos sensibles</h2>
+
+          <p>
+            La Corporación evitará recopilar información
+            sensible que no resulte indispensable
+            para sus actividades.
+          </p>
+
+          <p>
+            Cuando su tratamiento sea legalmente procedente,
+            se informará al titular sobre la naturaleza
+            de los datos, su finalidad y el carácter
+            voluntario de su suministro, obteniendo
+            la autorización explícita cuando corresponda.
+          </p>
+
+          <p>
+            La participación en actividades institucionales
+            no estará condicionada a la entrega
+            de datos sensibles.
+          </p>
+
+        </section>
+
+        <!-- 12 -->
+
+        <section class="policy-block" id="menores">
+
+          <h2>12. Protección de niños, niñas y adolescentes</h2>
+
+          <p>
+            COINDI brindará especial protección
+            a los datos personales de menores de edad
+            vinculados a sus programas e iniciativas.
+          </p>
+
+          <p>
+            Su tratamiento deberá respetar el interés
+            superior del menor y garantizar
+            sus derechos fundamentales.
+          </p>
+
+          <p>
+            Cuando corresponda, se solicitará autorización
+            a su representante legal, garantizando
+            previamente el derecho del menor
+            a expresar su opinión de acuerdo
+            con su edad y madurez.
+          </p>
+
+          <p>
+            Se evitará publicar información que pueda
+            comprometer su privacidad, seguridad,
+            integridad o dignidad.
+          </p>
+
+        </section>
+
+        <!-- 13 -->
+
+        <section class="policy-block" id="imagen">
+
+          <h2>13. Uso de fotografías, videos y voz</h2>
+
+          <p>
+            La captura y utilización de fotografías,
+            videos y registros de voz con fines institucionales,
+            promocionales, educativos o audiovisuales
+            se realizará respetando los derechos
+            de las personas involucradas.
+          </p>
+
+          <p>
+            Cuando sea necesaria, se solicitará
+            una autorización específica que identifique
+            las finalidades y los medios de difusión.
+          </p>
+
+          <p>
+            La autorización general de tratamiento
+            de datos no sustituirá automáticamente
+            la autorización de uso de imagen y voz.
+          </p>
+
+        </section>
+
+        <!-- 14 -->
+
+        <section class="policy-block" id="seguridad">
+
+          <h2>14. Almacenamiento y seguridad</h2>
+
+          <p>
+            La Corporación podrá utilizar herramientas
+            físicas y digitales para gestionar su información,
+            incluyendo Google Drive, Google Forms
+            y Google Sheets.
+          </p>
+
+          <p>
+            Para proteger los datos personales,
+            implementará medidas como:
+          </p>
+
+          <ul>
+
+            <li>
+              Acceso limitado a personas autorizadas.
+            </li>
+
+            <li>
+              Protección de cuentas mediante
+              contraseñas seguras y verificación en dos pasos.
+            </li>
+
+            <li>
+              Control de permisos de acceso a formularios,
+              documentos y bases de datos.
+            </li>
+
+            <li>
+              Copias de seguridad cuando sean necesarias.
+            </li>
+
+            <li>Gestión de incidentes de seguridad.</li>
+
+            <li>
+              Eliminación segura de información
+              cuando corresponda.
+            </li>
+
+          </ul>
+
+          <p>
+            Las bases de datos que contengan información
+            personal no estarán disponibles públicamente.
+          </p>
+
+        </section>
+
+        <!-- 15 -->
+
+        <section class="policy-block" id="terceros">
+
+          <h2>15. Comunicación de datos a terceros</h2>
+
+          <p>
+            COINDI no comercializará los datos
+            personales de sus titulares.
+          </p>
+
+          <p>
+            La información únicamente podrá comunicarse
+            a terceros cuando exista una finalidad legítima,
+            una autorización aplicable, una obligación legal
+            u otra circunstancia permitida por la normativa.
+          </p>
+
+          <p>
+            El uso de proveedores tecnológicos nacionales
+            o internacionales estará sujeto a las condiciones
+            legales aplicables a la transmisión y transferencia
+            de datos personales.
+          </p>
+
+        </section>
+
+        <!-- 16 -->
+
+        <section class="policy-block" id="consultas">
+
+          <h2>16. Atención de consultas y reclamos</h2>
+
+          <p>
+            Los titulares podrán ejercer sus derechos
+            a través del correo institucional:
+          </p>
+
+          <p>
+            <strong>
+              <a href="mailto:corpoindicomunicaciones@gmail.com">
+                corpoindicomunicaciones@gmail.com
+              </a>
+            </strong>
+          </p>
+
+          <p>
+            También podrán solicitar orientación
+            mediante el teléfono institucional
+            o presentar una solicitud escrita
+            en el domicilio de la Corporación.
+          </p>
+
+          <p>
+            La solicitud deberá permitir identificar
+            al titular, acreditar su identidad
+            o representación cuando corresponda,
+            describir su petición e indicar
+            un medio de respuesta.
+          </p>
+
+          <div class="privacy-deadlines">
+
+            <div class="deadline-card">
+
+              <h3>Consultas</h3>
+
+              <strong>10 días hábiles</strong>
+
+              <p>
+                Desde su recepción. Ampliación máxima
+                de cinco días hábiles adicionales,
+                previa información al interesado.
+              </p>
+
+            </div>
+
+            <div class="deadline-card">
+
+              <h3>Reclamos</h3>
+
+              <strong>15 días hábiles</strong>
+
+              <p>
+                Desde el día siguiente a su recepción.
+                Ampliación máxima de ocho días
+                hábiles adicionales, previa información.
+              </p>
+
+            </div>
+
+          </div>
+
+          <p>
+            <strong>Consultas:</strong>
+            serán atendidas en un máximo de diez días
+            hábiles desde su recepción. Cuando sea
+            necesario ampliar este término, se informarán
+            las razones y la fecha de respuesta,
+            sin exceder cinco días hábiles adicionales.
+          </p>
+
+          <p>
+            <strong>Reclamos:</strong>
+            serán atendidos en un máximo de quince días
+            hábiles, contados a partir del día siguiente
+            a su recepción. Cuando sea necesario ampliar
+            el plazo, se informará al interesado,
+            sin exceder ocho días hábiles adicionales.
+          </p>
+
+          <p>
+            Los reclamos incompletos serán objeto
+            de requerimiento dentro de los cinco días
+            siguientes a su recepción. Si transcurren
+            dos meses sin que se aporte la información
+            solicitada, se entenderá desistido el reclamo.
+          </p>
+
+          <p>
+            Cuando la Corporación no sea competente,
+            remitirá el reclamo a quien corresponda
+            dentro de los dos días hábiles siguientes
+            e informará al interesado.
+          </p>
+
+          <p>
+            Una vez recibido el reclamo completo,
+            se identificará en la base de datos
+            como reclamo en trámite dentro de los dos
+            días hábiles siguientes, hasta su resolución.
+          </p>
+
+          <p>
+            La atención de solicitudes relacionadas
+            con los derechos de protección de datos
+            será gratuita.
+          </p>
+
+        </section>
+
+        <!-- 17 -->
+
+        <section class="policy-block" id="conservacion">
+
+          <h2>17. Conservación de la información</h2>
+
+          <p>
+            Los datos personales serán conservados
+            durante el tiempo necesario para cumplir
+            las finalidades autorizadas y las obligaciones
+            legales, administrativas, contables
+            o contractuales aplicables.
+          </p>
+
+          <p>
+            Una vez agotadas dichas finalidades
+            y vencidos los períodos de conservación
+            obligatoria, la información será eliminada
+            de manera segura o anonimizada,
+            según corresponda.
+          </p>
+
+        </section>
+
+        <!-- 18 -->
+
+        <section class="policy-block" id="responsabilidad">
+
+          <h2>18. Responsabilidad institucional</h2>
+
+          <p>
+            La Corporación designará formalmente
+            a la persona o área encargada de:
+          </p>
+
+          <ul>
+
+            <li>
+              Orientar el cumplimiento de esta política.
+            </li>
+
+            <li>
+              Administrar los permisos de acceso
+              a la información.
+            </li>
+
+            <li>
+              Atender consultas, peticiones y reclamos.
+            </li>
+
+            <li>
+              Conservar las evidencias de autorización.
+            </li>
+
+            <li>
+              Promover buenas prácticas
+              de protección de datos.
+            </li>
+
+            <li>
+              Gestionar incidentes y revisar periódicamente
+              los procedimientos institucionales.
+            </li>
+
+          </ul>
+
+        </section>
+
+        <!-- 19 -->
+
+        <section class="policy-block" id="modificaciones">
+
+          <h2>19. Modificaciones</h2>
+
+          <p>
+            La presente política podrá actualizarse
+            cuando se produzcan cambios normativos,
+            tecnológicos, administrativos o institucionales.
+          </p>
+
+          <p>
+            Las modificaciones sustanciales serán comunicadas
+            oportunamente a los titulares. Cuando se incorporen
+            nuevas finalidades que requieran consentimiento,
+            se solicitará una nueva autorización.
+          </p>
+
+        </section>
+
+        <!-- 20 -->
+
+        <section class="policy-block" id="vigencia">
+
+          <h2>20. Vigencia</h2>
+
+          <p>
+            La presente política entrará en vigor
+            a partir de la fecha de su aprobación
+            formal por el órgano competente
+            de la Corporación Insular Digital.
+          </p>
+
+          <p>
+            Las bases de datos permanecerán vigentes
+            mientras subsistan las finalidades legítimas
+            que justificaron su creación y los períodos
+            de conservación legalmente aplicables.
+          </p>
+
+          <div class="responsible-data">
+
+            <p>
+              <strong>Código:</strong> COINDI-POL-001
+            </p>
+
+            <p>
+              <strong>Versión:</strong> 01
+            </p>
+
+            <p>
+              <strong>Fecha de aprobación:</strong>
+              Pendiente de aprobación institucional.
+            </p>
+
+            <p>
+              <strong>Fecha de vigencia:</strong>
+              Pendiente.
+            </p>
+
+          </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+
+        <section class="privacy-contact">
+
+          <div class="eyebrow">
+            Protección de datos personales
+          </div>
+
+          <h2>
+            ¿Tienes alguna consulta sobre tus datos?
+          </h2>
+
+          <p>
+            Puedes comunicarte con la Corporación
+            Insular Digital para solicitar información,
+            ejercer tus derechos o presentar
+            consultas y reclamos relacionados
+            con el tratamiento de tus datos personales.
+          </p>
+
+          <div class="actions">
+
+            <a
+              class="btn yellow"
+              href="mailto:corpoindicomunicaciones@gmail.com?subject=Solicitud%20de%20protecci%C3%B3n%20de%20datos%20personales">
+              Enviar solicitud
+            </a>
+
+            <button
+              class="btn white-outline"
+              type="button"
+              onclick="window.print()">
+              Imprimir política
+            </button>
+
+          </div>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+  <div class="wrap">
+
+    <div class="footer-grid">
+
+      <div>
+
+        <img
+          class="footer-logo"
+          src="assets/logo-coindi-oscuro.png"
+          alt="Corporación Insular Digital"
+          loading="lazy">
+
+        <p>
+          Conectamos territorios,
+          fortalecemos comunidades.
+        </p>
+
+        <p>COINDI</p>
+
+        <nav
+          class="footer-social"
+          aria-label="Redes sociales">
+
+          <!-- FACEBOOK -->
+
+          <a
+            href="https://www.facebook.com/corpoindi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v8z"/>
+
+            </svg>
+
+          </a>
+
+          <!-- INSTAGRAM -->
+
+          <a
+            href="https://www.instagram.com/corpoindi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path
+                fill-rule="evenodd"
+                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z M7 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z M18 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/>
+
+            </svg>
+
+          </a>
+
+          <!-- TIKTOK -->
+
+          <a
+            href="https://www.tiktok.com/@corpoindi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path d="M13 2h4c0 3 2 5 5 5v4c-2 0-4-1-5-2v8a6 6 0 1 1-6-6v4a2 2 0 1 0 2 2z"/>
+
+            </svg>
+
+          </a>
+
+          <!-- YOUTUBE -->
+
+          <a
+            href="https://www.youtube.com/@corpoindi"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+
+              <path
+                fill-rule="evenodd"
+                d="M3 4h18q3 0 3 4v8q0 4-3 4H3q-3 0-3-4V8q0-4 3-4z M9 8v8l7-4z"/>
+
+            </svg>
+
+          </a>
+
+        </nav>
+
+      </div>
+
+      <div>
+
+        <h3>Explora</h3>
+
+        <nav class="footer-links">
+
+          <a href="conocenos.html">Conócenos</a>
+          <a href="programas.html">Programas</a>
+          <a href="INSU.html">INSU</a>
+
+          <a href="index.html#impacto">
+            Experiencias y avances
+          </a>
+
+          <a href="servicios.html">Servicios</a>
+
+          <a href="participa.html#formas">
+            Participa
+          </a>
+
+          <a href="privacidad.html" aria-current="page">
+            Política de privacidad
+          </a>
+
+        </nav>
+
+      </div>
+
+      <div>
+
+        <h3>Contacto institucional</h3>
+
+        <p>
+
+          <a href="mailto:corpoindicomunicaciones@gmail.com">
+            corpoindicomunicaciones@gmail.com
+          </a>
+
+        </p>
+
+        <p>
+
+          <a
+            href="https://wa.me/573215978125"
+            target="_blank"
+            rel="noopener noreferrer">
+            WhatsApp
+          </a>
+
+        </p>
+
+        <p>
+          Bocachica, Cartagena de Indias, Colombia.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="legal">
+
+      © <span id="anio">2026</span>
+      Corporación Insular Digital.
+      Todos los derechos reservados.
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const boton = document.getElementById('boton-menu');
+
+const menu = document.getElementById('menu-principal');
+
+function abrir(estado) {
+
+  menu.classList.toggle('open', estado);
+
+  boton.setAttribute(
+    'aria-expanded',
+    String(estado)
+  );
+
+  boton.setAttribute(
+    'aria-label',
+    estado ? 'Cerrar menú' : 'Abrir menú'
+  );
+
+  boton.textContent = estado ? '✕' : '☰';
+
+}
+
+boton.addEventListener('click', () => {
+
+  abrir(!menu.classList.contains('open'));
+
+});
+
+menu.querySelectorAll('a').forEach(a => {
+
+  a.addEventListener('click', () => abrir(false));
+
+});
+
+document.addEventListener('click', e => {
+
+  if (
+    !menu.contains(e.target) &&
+    !boton.contains(e.target)
+  ) {
+
+    abrir(false);
+
+  }
+
+});
+
+document.addEventListener('keydown', e => {
+
+  if (
+    e.key === 'Escape' &&
+    menu.classList.contains('open')
+  ) {
+
+    abrir(false);
+    boton.focus();
+
+  }
+
+});
+
+window.matchMedia('(max-width:600px)')
+  .addEventListener('change', () => abrir(false));
+
+document.getElementById('anio').textContent =
+  new Date().getFullYear();
+
+document.documentElement.classList.add('js');
+
+</script>
+
+</body>
+</html>
