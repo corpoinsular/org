@@ -23,7 +23,6 @@
 /* AJUSTES EXCLUSIVOS DE SERVICIOS */
 
 .services-page main > .services-hero:before {
-
   background:
     linear-gradient(
       90deg,
@@ -34,30 +33,24 @@
     url('assets/portada-servicios.jpg?v=20261128-3')
     center 25%/cover no-repeat,
     var(--navy);
-
 }
 
 .services-page .offer-list {
-
   list-style: none;
   padding: 0;
   margin: 0 0 22px;
   width: 100%;
   color: var(--muted);
   font-size: .95rem;
-
 }
 
 .services-page .offer-list li {
-
   position: relative;
   padding: 5px 0 5px 23px;
   line-height: 1.55;
-
 }
 
 .services-page .offer-list li:before {
-
   content: '';
   position: absolute;
   left: 2px;
@@ -67,76 +60,93 @@
   border-left: 2px solid #005e9b;
   border-bottom: 2px solid #005e9b;
   transform: rotate(-45deg);
-
 }
 
 .services-page .service-photo {
-
   background:
     var(--navy)
     url('assets/servicios-produccion.jpg?v=20261128-3')
     center/cover no-repeat;
-
 }
 
 .services-page .audience-icon {
-
   width: 28px;
   height: 28px;
   margin-top: 1px;
-
 }
 
 .services-page .service-list .service {
-
   align-items: flex-start;
-
 }
 
 /* PARTICIPACIÓN INSTITUCIONAL */
 
 .services-page .support-actions {
-
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   margin-top: 24px;
-
 }
 
 .services-page .support-actions .link {
-
   margin-top: 0;
-
 }
 
 .services-page .institutional-cooperation {
-
   border-top: 1px solid var(--border);
-
 }
 
 .services-page .cooperation-card {
-
   padding: clamp(24px,4vw,40px);
   background: #F3F8FA;
   border: 1px solid var(--border);
   border-top: 3px solid #008BE0;
   border-radius: 12px;
-
 }
 
 .services-page .cooperation-card h3 {
-
   margin: 12px 0;
-
 }
 
 .services-page .cooperation-card .actions {
-
   margin-top: 20px;
+}
 
+/* CANALES DE ATENCIÓN COMERCIAL */
+
+.services-page .commercial-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.services-page .commercial-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.services-page .commercial-actions svg {
+  width: 19px;
+  height: 19px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.services-page .commercial-note {
+  font-size: .8rem;
+  line-height: 1.6;
+  color: #d9e7f0;
+  margin: 18px 0 0;
+  max-width: 680px;
 }
 
 /* RESPONSIVE */
@@ -144,21 +154,24 @@
 @media(max-width:600px) {
 
   .services-page main > .services-hero:before {
-
     background-position: center,60% 25%;
-
   }
 
   .services-page .offer-list {
-
     font-size: .92rem;
-
   }
 
   .services-page .support-actions {
-
     align-items: flex-start;
+  }
 
+  .services-page .commercial-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .services-page .commercial-actions .btn {
+    width: 100%;
   }
 
 }
@@ -170,9 +183,7 @@
 <body class="services-page">
 
 <a class="skip" href="#contenido">
-
   Saltar al contenido
-
 </a>
 
 <!-- ENCABEZADO -->
@@ -182,11 +193,9 @@
   <div class="wrap nav">
 
     <a class="brand" href="index.html">
-
       <img
         alt="Corporación Insular Digital"
         src="assets/logo-coindi-claro.png">
-
     </a>
 
     <button
@@ -196,9 +205,7 @@
       class="toggle"
       id="boton-menu"
       type="button">
-
       ☰
-
     </button>
 
     <nav
@@ -206,42 +213,20 @@
       class="menu"
       id="menu-principal">
 
-      <a href="index.html">
+      <a href="index.html">Inicio</a>
 
-        Inicio
+      <a href="conocenos.html">Conócenos</a>
 
-      </a>
+      <a href="programas.html">Programas</a>
 
-      <a href="conocenos.html">
+      <a href="INSU.html">INSU</a>
 
-        Conócenos
-
-      </a>
-
-      <a href="programas.html">
-
-        Programas
-
-      </a>
-
-      <a href="INSU.html">
-
-        INSU
-
-      </a>
-
-      <a aria-current="page"
-         href="servicios.html">
-
+      <a aria-current="page" href="servicios.html">
         Servicios
-
       </a>
 
-      <a class="btn yellow"
-         href="participa.html#formas">
-
+      <a class="btn yellow" href="participa.html#formas">
         Participa
-
       </a>
 
     </nav>
@@ -261,40 +246,27 @@
     <div class="hero-copy">
 
       <div class="eyebrow">
-
         Servicios COINDI
-
       </div>
 
       <h1>
-
         Ideas que conectan.
-
         <span>Soluciones que transforman.</span>
-
       </h1>
 
       <p>
-
         Comunicación, creatividad y tecnología
         al servicio de tus proyectos.
-
       </p>
 
       <div class="actions">
 
-        <a class="btn yellow"
-           href="#servicios">
-
+        <a class="btn yellow" href="#servicios">
           Explora los servicios
-
         </a>
 
-        <a class="btn white-outline"
-           href="#contacto">
-
+        <a class="btn white-outline" href="#contacto">
           Hablemos de tu proyecto
-
         </a>
 
       </div>
@@ -314,23 +286,17 @@
     <div class="intro">
 
       <div class="eyebrow">
-
         Nuestras soluciones
-
       </div>
 
       <h2>
-
         Capacidades al servicio de tus ideas.
-
       </h2>
 
       <p>
-
         Desarrollamos propuestas ajustadas
         a los objetivos, recursos y necesidades
         de cada proyecto.
-
       </p>
 
     </div>
@@ -357,44 +323,22 @@
 
         </svg>
 
-        <h3>
-
-          Producción audiovisual
-
-        </h3>
+        <h3>Producción audiovisual</h3>
 
         <ul class="offer-list">
 
-          <li>
+          <li>Videos institucionales y promocionales</li>
 
-            Videos institucionales y promocionales
+          <li>Fotografía y cobertura de eventos</li>
 
-          </li>
+          <li>Entrevistas y registro documental</li>
 
-          <li>
-
-            Fotografía y cobertura de eventos
-
-          </li>
-
-          <li>
-
-            Entrevistas y registro documental
-
-          </li>
-
-          <li>
-
-            Edición audiovisual
-
-          </li>
+          <li>Edición audiovisual</li>
 
         </ul>
 
         <a class="link" href="#contacto">
-
           Consultar servicio →
-
         </a>
 
       </article>
@@ -412,44 +356,22 @@
 
         </svg>
 
-        <h3>
-
-          Comunicación y diseño
-
-        </h3>
+        <h3>Comunicación y diseño</h3>
 
         <ul class="offer-list">
 
-          <li>
+          <li>Identidad visual y diseño gráfico</li>
 
-            Identidad visual y diseño gráfico
+          <li>Piezas publicitarias</li>
 
-          </li>
+          <li>Contenidos para redes sociales</li>
 
-          <li>
-
-            Piezas publicitarias
-
-          </li>
-
-          <li>
-
-            Contenidos para redes sociales
-
-          </li>
-
-          <li>
-
-            Comunicación institucional
-
-          </li>
+          <li>Comunicación institucional</li>
 
         </ul>
 
         <a class="link" href="#contacto">
-
           Consultar servicio →
-
         </a>
 
       </article>
@@ -474,45 +396,25 @@
 
         </svg>
 
-        <h3>
-
-          Soluciones digitales
-
-        </h3>
+        <h3>Soluciones digitales</h3>
 
         <ul class="offer-list">
 
-          <li>
+          <li>Sitios web informativos</li>
 
-            Sitios web informativos
+          <li>Presencia digital</li>
 
-          </li>
-
-          <li>
-
-            Presencia digital
-
-          </li>
+          <li>Formularios digitales</li>
 
           <li>
-
-            Formularios digitales
-
-          </li>
-
-          <li>
-
             Herramientas digitales para organizaciones
             y emprendimientos
-
           </li>
 
         </ul>
 
         <a class="link" href="#contacto">
-
           Consultar servicio →
-
         </a>
 
       </article>
@@ -530,45 +432,25 @@
 
         </svg>
 
-        <h3>
-
-          Formación especializada
-
-        </h3>
+        <h3>Formación especializada</h3>
 
         <ul class="offer-list">
 
-          <li>
+          <li>Talleres de comunicación</li>
 
-            Talleres de comunicación
+          <li>Creación de contenidos</li>
 
-          </li>
-
-          <li>
-
-            Creación de contenidos
-
-          </li>
+          <li>Herramientas digitales</li>
 
           <li>
-
-            Herramientas digitales
-
-          </li>
-
-          <li>
-
             Producción audiovisual,
             según las necesidades del proyecto
-
           </li>
 
         </ul>
 
         <a class="link" href="#contacto">
-
           Consultar servicio →
-
         </a>
 
       </article>
@@ -589,47 +471,34 @@
       aria-label="Grupo de personas reunidas junto a micrófonos, archivo de comunicación comunitaria"
       class="service-photo"
       role="img">
-
     </div>
 
     <div>
 
       <div class="eyebrow">
-
         Nuestro diferencial
-
       </div>
 
       <h2>
-
         Servicios con propósito social.
-
       </h2>
 
       <p>
-
         Además de ofrecer soluciones de comunicación
         y tecnología, nuestros servicios contribuyen
         a la sostenibilidad institucional
         y al fortalecimiento de los procesos sociales
         que impulsamos en las comunidades.
-
       </p>
 
       <div class="support-actions">
 
-        <a class="link"
-           href="programas.html">
-
+        <a class="link" href="programas.html">
           Conoce nuestros programas →
-
         </a>
 
-        <a class="link"
-           href="participa.html#donaciones">
-
+        <a class="link" href="participa.html#donaciones">
           Apoya nuestro propósito →
-
         </a>
 
       </div>
@@ -649,22 +518,18 @@
     <div class="intro">
 
       <div class="eyebrow">
-
         A quiénes acompañamos
-
       </div>
 
       <h2>
-
         Soluciones para diferentes proyectos.
-
       </h2>
 
     </div>
 
     <div class="service-list">
 
-      <!-- EMPRESAS Y EMPRENDIMIENTOS -->
+      <!-- EMPRESAS -->
 
       <article class="service">
 
@@ -680,24 +545,18 @@
 
         <div>
 
-          <h3>
-
-            Empresas y emprendimientos
-
-          </h3>
+          <h3>Empresas y emprendimientos</h3>
 
           <p>
-
             Comunicación de productos,
             servicios y actividades.
-
           </p>
 
         </div>
 
       </article>
 
-      <!-- ORGANIZACIONES E INSTITUCIONES -->
+      <!-- INSTITUCIONES -->
 
       <article class="service">
 
@@ -713,24 +572,18 @@
 
         <div>
 
-          <h3>
-
-            Organizaciones e instituciones
-
-          </h3>
+          <h3>Organizaciones e instituciones</h3>
 
           <p>
-
             Documentación y divulgación
             de proyectos y actividades.
-
           </p>
 
         </div>
 
       </article>
 
-      <!-- PROYECTOS CULTURALES -->
+      <!-- COMUNIDADES -->
 
       <article class="service">
 
@@ -748,24 +601,18 @@
 
         <div>
 
-          <h3>
-
-            Proyectos culturales y comunitarios
-
-          </h3>
+          <h3>Proyectos culturales y comunitarios</h3>
 
           <p>
-
             Visibilización de iniciativas,
             memoria y participación.
-
           </p>
 
         </div>
 
       </article>
 
-      <!-- PROYECTOS INDEPENDIENTES -->
+      <!-- INDEPENDIENTES -->
 
       <article class="service">
 
@@ -783,17 +630,11 @@
 
         <div>
 
-          <h3>
-
-            Personas y proyectos independientes
-
-          </h3>
+          <h3>Personas y proyectos independientes</h3>
 
           <p>
-
             Apoyo en contenidos audiovisuales,
             gráficos y digitales.
-
           </p>
 
         </div>
@@ -815,15 +656,11 @@
     <div class="intro">
 
       <div class="eyebrow">
-
         Así trabajamos
-
       </div>
 
       <h2>
-
         Del propósito a la entrega.
-
       </h2>
 
     </div>
@@ -834,17 +671,11 @@
 
         <span>01</span>
 
-        <h3>
-
-          Escuchamos
-
-        </h3>
+        <h3>Escuchamos</h3>
 
         <p>
-
           Conocemos tu proyecto,
           necesidades y objetivos.
-
         </p>
 
       </article>
@@ -853,17 +684,11 @@
 
         <span>02</span>
 
-        <h3>
-
-          Planificamos
-
-        </h3>
+        <h3>Planificamos</h3>
 
         <p>
-
           Definimos alcance, recursos,
           tiempos y cotización.
-
         </p>
 
       </article>
@@ -872,16 +697,10 @@
 
         <span>03</span>
 
-        <h3>
-
-          Creamos
-
-        </h3>
+        <h3>Creamos</h3>
 
         <p>
-
           Desarrollamos la solución acordada.
-
         </p>
 
       </article>
@@ -890,17 +709,11 @@
 
         <span>04</span>
 
-        <h3>
-
-          Entregamos
-
-        </h3>
+        <h3>Entregamos</h3>
 
         <p>
-
           Revisamos y entregamos conforme
           a las condiciones establecidas.
-
         </p>
 
       </article>
@@ -922,32 +735,23 @@
     <div>
 
       <div class="eyebrow">
-
         Articulación institucional
-
       </div>
 
       <h2>
-
         Construyamos oportunidades juntos.
-
       </h2>
 
       <p>
-
         Además de nuestros servicios especializados,
         promovemos la articulación con empresas,
         instituciones, organizaciones y comunidades
         interesadas en impulsar iniciativas de desarrollo
         social, comunicación, cultura e inclusión digital.
-
       </p>
 
-      <a class="link"
-         href="participa.html#formas">
-
+      <a class="link" href="participa.html#formas">
         Conoce cómo participar →
-
       </a>
 
     </div>
@@ -965,29 +769,20 @@
 
       </svg>
 
-      <h3>
-
-        Alianzas y cooperación
-
-      </h3>
+      <h3>Alianzas y cooperación</h3>
 
       <p>
-
         Si deseas desarrollar una iniciativa conjunta
         o contribuir al fortalecimiento
         de nuestros procesos comunitarios,
         conversemos sobre las posibilidades
         de colaboración.
-
       </p>
 
       <div class="actions">
 
-        <a class="btn dark"
-           href="participa.html#alianzas">
-
+        <a class="btn dark" href="participa.html#alianzas">
           Propón una alianza
-
         </a>
 
       </div>
@@ -1005,47 +800,89 @@
   <div class="wrap">
 
     <div class="eyebrow">
-
       Hablemos
-
     </div>
 
     <h2>
-
       ¿Tienes un proyecto en mente?
-
     </h2>
 
     <p>
-
       Cuéntanos qué necesitas.
       Revisaremos el alcance
       y prepararemos una propuesta
       según nuestras capacidades.
-
     </p>
 
-    <div class="actions">
+    <div class="commercial-actions">
+
+      <!-- FORMULARIO DE COTIZACIÓN -->
 
       <a
         class="btn yellow"
-        href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n."
+        href="https://docs.google.com/forms/d/e/1FAIpQLScrZXrLwjh3VqrHrc2k51KqyI_yi9qzsjNPgA8sSo8EUvBiLA/viewform?usp=publish-editor"
         target="_blank"
         rel="noopener noreferrer">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+
+          <rect x="5" y="4" width="14" height="17" rx="2"/>
+
+          <rect x="9" y="2" width="6" height="4" rx="1"/>
+
+          <path d="M9 10h6M9 14h6M9 18h4"/>
+
+        </svg>
 
         Solicitar cotización
 
       </a>
 
+      <!-- WHATSAPP -->
+
+      <a
+        class="btn white-outline"
+        href="https://wa.me/573215978125?text=Hola%20COINDI%2C%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20sus%20servicios%20especializados."
+        target="_blank"
+        rel="noopener noreferrer">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+
+          <path d="M21 11.5a9 9 0 0 1-9 9 9 9 0 0 1-4-.9L3 21l1.4-4.8A9 9 0 1 1 21 11.5Z"/>
+
+          <path d="M8 8c0 4 4 8 8 8"/>
+
+        </svg>
+
+        Consultar por WhatsApp
+
+      </a>
+
+      <!-- CORREO ELECTRÓNICO -->
+
       <a
         class="btn white-outline"
         href="mailto:corpoindicomunicaciones@gmail.com?subject=Consulta%20sobre%20servicios%20COINDI">
+
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+
+          <path d="m3 6 9 7 9-7"/>
+
+        </svg>
 
         Escríbenos por correo
 
       </a>
 
     </div>
+
+    <p class="commercial-note">
+      El envío de una solicitud no implica una contratación
+      ni un compromiso de pago. Las propuestas se elaboran
+      de acuerdo con las características de cada proyecto.
+    </p>
 
   </div>
 
@@ -1072,10 +909,8 @@
           src="assets/logo-coindi-oscuro.png">
 
         <p>
-
           Conectamos territorios,
           fortalecemos comunidades.
-
         </p>
 
         <p>COINDI</p>
@@ -1180,51 +1015,25 @@
 
       <div>
 
-        <h3>
-
-          Explora
-
-        </h3>
+        <h3>Explora</h3>
 
         <nav
           aria-label="Enlaces del pie de página"
           class="footer-links">
 
-          <a href="conocenos.html">
+          <a href="conocenos.html">Conócenos</a>
 
-            Conócenos
+          <a href="programas.html">Programas</a>
 
-          </a>
-
-          <a href="programas.html">
-
-            Programas
-
-          </a>
-
-          <a href="INSU.html">
-
-            INSU
-
-          </a>
+          <a href="INSU.html">INSU</a>
 
           <a href="index.html#impacto">
-
             Experiencias y avances
-
           </a>
 
-          <a href="servicios.html">
+          <a href="servicios.html">Servicios</a>
 
-            Servicios
-
-          </a>
-
-          <a href="participa.html#formas">
-
-            Participa
-
-          </a>
+          <a href="participa.html#formas">Participa</a>
 
         </nav>
 
@@ -1234,18 +1043,12 @@
 
       <div>
 
-        <h3>
-
-          Contacto institucional
-
-        </h3>
+        <h3>Contacto institucional</h3>
 
         <p>
 
           <a href="mailto:corpoindicomunicaciones@gmail.com">
-
             corpoindicomunicaciones@gmail.com
-
           </a>
 
         </p>
@@ -1264,9 +1067,7 @@
         </p>
 
         <p>
-
           Bocachica, Cartagena de Indias, Colombia.
-
         </p>
 
       </div>
@@ -1361,5 +1162,4 @@ document.documentElement.classList.add('js');
 </script>
 
 </body>
-
 </html>
