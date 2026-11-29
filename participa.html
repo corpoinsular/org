@@ -15,9 +15,7 @@
 
 <style>
 
-/* =========================================
-   COINDI - SISTEMA VISUAL INSTITUCIONAL
-========================================= */
+/* IDENTIDAD INSTITUCIONAL */
 
 :root {
   --primary: #081540;
@@ -35,9 +33,7 @@
   --body: Inter, Arial, sans-serif;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 html {
   scroll-behavior: smooth;
@@ -51,19 +47,11 @@ body {
   background: white;
 }
 
-img {
-  display: block;
-  max-width: 100%;
-}
+img { display: block; max-width: 100%; }
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
+a { color: inherit; text-decoration: none; }
 
-button {
-  font: inherit;
-}
+button { font: inherit; }
 
 a:focus-visible,
 button:focus-visible {
@@ -71,9 +59,7 @@ button:focus-visible {
   outline-offset: 4px;
 }
 
-h1, h2, h3, p {
-  margin: 0;
-}
+h1, h2, h3, p { margin: 0; }
 
 h1, h2, h3 {
   font-family: var(--heading);
@@ -92,9 +78,7 @@ h3 {
   color: var(--navy);
 }
 
-p {
-  margin: 0 0 16px;
-}
+p { margin: 0 0 16px; }
 
 .wrap {
   width: min(1200px, calc(100% - 48px));
@@ -110,13 +94,9 @@ p {
   padding: 12px;
 }
 
-.skip:focus {
-  top: 10px;
-}
+.skip:focus { top: 10px; }
 
-/* =========================================
-   ENCABEZADO Y NAVEGACIÓN
-========================================= */
+/* ENCABEZADO */
 
 header {
   position: sticky;
@@ -148,9 +128,7 @@ header {
   font-weight: 700;
 }
 
-.menu a:not(.btn) {
-  position: relative;
-}
+.menu a:not(.btn) { position: relative; }
 
 .menu a:not(.btn)::after {
   content: '';
@@ -169,9 +147,7 @@ header {
   transform: scaleX(1);
 }
 
-.menu a[aria-current] {
-  color: var(--primary);
-}
+.menu a[aria-current] { color: var(--primary); }
 
 .toggle {
   display: none;
@@ -183,9 +159,7 @@ header {
   cursor: pointer;
 }
 
-/* =========================================
-   BOTONES Y COMPONENTES
-========================================= */
+/* BOTONES Y COMPONENTES */
 
 .btn {
   display: inline-flex;
@@ -201,18 +175,14 @@ header {
   text-align: center;
 }
 
-.btn:hover {
-  transform: translateY(-2px);
-}
+.btn:hover { transform: translateY(-2px); }
 
 .yellow {
   background: var(--yellow);
   color: var(--navy);
 }
 
-.yellow:hover {
-  background: #ffd35c;
-}
+.yellow:hover { background: #ffd35c; }
 
 .dark {
   background: var(--primary);
@@ -224,9 +194,7 @@ header {
   color: white;
 }
 
-.white-outline:hover {
-  background: #ffffff18;
-}
+.white-outline:hover { background: #ffffff18; }
 
 .actions {
   display: flex;
@@ -279,9 +247,7 @@ svg.line-icon {
   padding-block: clamp(48px, 6vw, 80px);
 }
 
-.light {
-  background: var(--light);
-}
+.light { background: var(--light); }
 
 .split,
 .grid2 {
@@ -290,13 +256,9 @@ svg.line-icon {
   gap: clamp(24px, 5vw, 64px);
 }
 
-.split {
-  align-items: center;
-}
+.split { align-items: center; }
 
-.grid2 {
-  gap: 24px;
-}
+.grid2 { gap: 24px; }
 
 .intro {
   max-width: 850px;
@@ -308,9 +270,7 @@ svg.line-icon {
   color: var(--muted);
 }
 
-/* =========================================
-   PORTADA PARTICIPA
-========================================= */
+/* PORTADA */
 
 .hero {
   position: relative;
@@ -369,13 +329,9 @@ main > .hero > .wrap {
   padding: 76px 0;
 }
 
-.hero-copy > * {
-  max-width: 100%;
-}
+.hero-copy > * { max-width: 100%; }
 
-.hero .eyebrow {
-  color: #b9e2ff;
-}
+.hero .eyebrow { color: #b9e2ff; }
 
 .hero h1 {
   font-size: clamp(2.25rem, 5vw, 4.5rem);
@@ -401,9 +357,7 @@ main > .hero > .wrap {
   gap: 12px;
 }
 
-/* =========================================
-   FORMAS DE PARTICIPACIÓN
-========================================= */
+/* FORMAS DE PARTICIPACIÓN */
 
 .participa-grid {
   display: grid;
@@ -435,13 +389,9 @@ main > .hero > .wrap {
   color: #005e9b;
 }
 
-.participa-card h3 {
-  margin: 14px 0 10px;
-}
+.participa-card h3 { margin: 14px 0 10px; }
 
-.participa-card p {
-  color: var(--muted);
-}
+.participa-card p { color: var(--muted); }
 
 .participa-card .link {
   margin-top: auto;
@@ -452,9 +402,25 @@ main > .hero > .wrap {
   outline: 2px solid var(--blue);
 }
 
-/* =========================================
-   DONACIONES
-========================================= */
+.participa-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.participa-links .link {
+  margin-top: 0;
+  padding-top: 4px;
+}
+
+.participa-links .link-secondary {
+  font-size: .85rem;
+  font-weight: 500;
+}
+
+/* DONACIONES */
 
 .participa-donaciones {
   border-top: 1px solid var(--border);
@@ -473,13 +439,8 @@ main > .hero > .wrap {
   border-top-color: var(--yellow);
 }
 
-.aporte-card h3 {
-  margin: 0;
-}
-
-.aporte-card p {
-  margin: 0;
-}
+.aporte-card h3,
+.aporte-card p { margin: 0; }
 
 .aporte-card .link {
   margin-top: auto;
@@ -491,9 +452,7 @@ main > .hero > .wrap {
   margin: 18px 0 0;
 }
 
-/* =========================================
-   COMPROMISO INSTITUCIONAL
-========================================= */
+/* COMPROMISO INSTITUCIONAL */
 
 .participa-compromiso {
   position: relative;
@@ -526,13 +485,9 @@ main > .hero > .wrap {
   margin-bottom: 10px;
 }
 
-/* =========================================
-   PROCESO DE VINCULACIÓN
-========================================= */
+/* PROCESO DE VINCULACIÓN */
 
-.participa-proceso {
-  padding-bottom: 32px;
-}
+.participa-proceso { padding-bottom: 32px; }
 
 .participa-num {
   font: 800 1.3rem var(--heading);
@@ -550,22 +505,16 @@ main > .hero > .wrap {
   padding: 22px 0 0;
 }
 
-.participa-steps h3 {
-  margin: 12px 0;
-}
+.participa-steps h3 { margin: 12px 0; }
 
 .participa-steps article p {
   color: var(--muted);
   margin-bottom: 0;
 }
 
-/* =========================================
-   LLAMADO A LA ACCIÓN
-========================================= */
+/* LLAMADO A LA ACCIÓN */
 
-.call {
-  padding-top: 12px;
-}
+.call { padding-top: 12px; }
 
 .call .wrap {
   position: relative;
@@ -591,21 +540,13 @@ main > .hero > .wrap {
   pointer-events: none;
 }
 
-.call h2 {
-  color: white;
-}
+.call h2 { color: white; }
 
-.call .eyebrow {
-  color: var(--yellow);
-}
+.call .eyebrow { color: var(--yellow); }
 
-.call .actions {
-  justify-content: flex-start;
-}
+.call .actions { justify-content: flex-start; }
 
-/* =========================================
-   PIE DE PÁGINA
-========================================= */
+/* PIE DE PÁGINA */
 
 footer {
   background: var(--navy);
@@ -639,13 +580,9 @@ footer h3 {
   gap: 8px;
 }
 
-footer a {
-  overflow-wrap: anywhere;
-}
+footer a { overflow-wrap: anywhere; }
 
-footer a:hover {
-  color: var(--yellow);
-}
+footer a:hover { color: var(--yellow); }
 
 .legal {
   border-top: 1px solid #ffffff20;
@@ -686,24 +623,18 @@ footer a:hover {
   background: #ffffff0d;
 }
 
-/* =========================================
-   DISEÑO RESPONSIVE
-========================================= */
+/* DISEÑO RESPONSIVE */
 
 @media (max-width: 850px) {
 
-  .nav {
-    min-height: 72px;
-  }
+  .nav { min-height: 72px; }
 
   .brand img {
     width: 150px;
     height: 55px;
   }
 
-  .split {
-    gap: 28px;
-  }
+  .split { gap: 28px; }
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
@@ -736,9 +667,7 @@ footer a:hover {
     object-fit: contain;
   }
 
-  .js header .toggle {
-    display: none;
-  }
+  .js header .toggle { display: none; }
 
   header .menu,
   .js header .menu,
@@ -757,38 +686,26 @@ footer a:hover {
     white-space: nowrap;
   }
 
-  header .menu a:not(.btn) {
-    padding: 4px 0;
-  }
+  header .menu a:not(.btn) { padding: 4px 0; }
 
-  header .menu .btn {
-    padding-inline: 12px;
-  }
+  header .menu .btn { padding-inline: 12px; }
 
 }
 
 @media (max-width: 600px) {
 
-  .wrap {
-    width: calc(100% - 36px);
-  }
+  .wrap { width: calc(100% - 36px); }
 
   .nav {
     gap: 12px;
     flex-wrap: wrap;
   }
 
-  .js .nav {
-    flex-wrap: nowrap;
-  }
+  .js .nav { flex-wrap: nowrap; }
 
-  .menu {
-    flex-wrap: wrap;
-  }
+  .menu { flex-wrap: wrap; }
 
-  .js .toggle {
-    display: block;
-  }
+  .js .toggle { display: block; }
 
   .js .menu {
     display: none;
@@ -803,13 +720,9 @@ footer a:hover {
     align-items: stretch;
   }
 
-  .js .menu.open {
-    display: flex;
-  }
+  .js .menu.open { display: flex; }
 
-  .menu a:not(.btn) {
-    padding: 8px 0;
-  }
+  .menu a:not(.btn) { padding: 8px 0; }
 
   .split,
   .grid2,
@@ -823,9 +736,7 @@ footer a:hover {
     width: calc(100% - 36px);
   }
 
-  .hero-copy {
-    padding: 48px 0;
-  }
+  .hero-copy { padding: 48px 0; }
 
   .hero h1 {
     font-size: clamp(2rem, 8.4vw, 3rem);
@@ -849,17 +760,11 @@ footer a:hover {
     padding: 24px;
   }
 
-  .participa-proceso {
-    padding-bottom: 26px;
-  }
+  .participa-proceso { padding-bottom: 26px; }
 
-  .call .wrap {
-    padding: 30px 24px;
-  }
+  .call .wrap { padding: 30px 24px; }
 
-  .call .actions {
-    margin-top: 0;
-  }
+  .call .actions { margin-top: 0; }
 
   .footer-grid > div:first-child {
     grid-column: auto;
@@ -869,9 +774,7 @@ footer a:hover {
 
 @media (prefers-reduced-motion: reduce) {
 
-  html {
-    scroll-behavior: auto;
-  }
+  html { scroll-behavior: auto; }
 
   *,
   *::before,
@@ -889,58 +792,52 @@ footer a:hover {
 
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<!-- ======================================
-     ENCABEZADO
-======================================= -->
+<!-- ENCABEZADO -->
 
 <header>
   <div class="wrap nav">
 
     <a class="brand" href="index.html">
-      <img
-        src="assets/logo-coindi-claro.png"
-        alt="Corporación Insular Digital">
+      <img src="assets/logo-coindi-claro.png"
+           alt="Corporación Insular Digital">
     </a>
 
-    <button
-      class="toggle"
-      id="boton-menu"
-      type="button"
-      aria-controls="menu-principal"
-      aria-expanded="false"
-      aria-label="Abrir menú">
+    <button class="toggle"
+            id="boton-menu"
+            type="button"
+            aria-controls="menu-principal"
+            aria-expanded="false"
+            aria-label="Abrir menú">
       ☰
     </button>
 
-    <nav
-      class="menu"
-      id="menu-principal"
-      aria-label="Navegación principal">
+    <nav class="menu"
+         id="menu-principal"
+         aria-label="Navegación principal">
 
       <a href="index.html">Inicio</a>
       <a href="conocenos.html">Conócenos</a>
       <a href="programas.html">Programas</a>
       <a href="INSU.html">INSU</a>
       <a href="servicios.html">Servicios</a>
-      <a class="btn yellow" href="participa.html" aria-current="page">
+
+      <a class="btn yellow"
+         href="participa.html"
+         aria-current="page">
         Participa
       </a>
 
     </nav>
-
   </div>
 </header>
 
 <main id="contenido">
 
-<!-- ======================================
-     PORTADA
-======================================= -->
+<!-- PORTADA -->
 
 <section class="hero interior-hero participa-hero">
 
   <div class="wrap">
-
     <div class="hero-copy">
 
       <div class="eyebrow">
@@ -969,16 +866,12 @@ footer a:hover {
         </a>
 
       </div>
-
     </div>
-
   </div>
 
 </section>
 
-<!-- ======================================
-     FORMAS DE VINCULACIÓN
-======================================= -->
+<!-- FORMAS DE VINCULACIÓN -->
 
 <section class="section" id="formas">
 
@@ -1030,7 +923,7 @@ footer a:hover {
 
       </article>
 
-      <!-- VOLUNTARIADO: FORMULARIO OFICIAL -->
+      <!-- VOLUNTARIADO -->
 
       <article class="card participa-card" id="voluntariado">
 
@@ -1095,7 +988,7 @@ footer a:hover {
 
       </article>
 
-      <!-- PROGRAMAS -->
+      <!-- PROGRAMAS SOCIALES: FORMULARIO OFICIAL -->
 
       <article class="card participa-card" id="comunidad">
 
@@ -1111,31 +1004,40 @@ footer a:hover {
         <h3>Participa en nuestros programas</h3>
 
         <p>
-          Conoce las oportunidades de aprendizaje y creación
-          comunitaria. Consulta las actividades y convocatorias
-          disponibles para vincularte.
+          Descubre oportunidades de aprendizaje, creatividad
+          e inclusión digital. Registra tu interés y conoce
+          nuestras próximas actividades y convocatorias.
         </p>
 
-        <a class="link" href="programas.html">
-          Conocer los programas →
-        </a>
+        <div class="participa-links">
+
+          <a class="link"
+             href="https://docs.google.com/forms/d/e/1FAIpQLSfNpltoczAP7SZ-MCshHy1ceAC5Mu49I7IKCZEJSHzO18gUog/viewform?usp=header"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            Registra tu interés →
+
+          </a>
+
+          <a class="link link-secondary" href="programas.html">
+            Conoce nuestros programas →
+          </a>
+
+        </div>
 
       </article>
 
     </div>
-
   </div>
 
 </section>
 
-<!-- ======================================
-     DONACIONES
-======================================= -->
+<!-- DONACIONES -->
 
-<section
-  class="section participa-donaciones"
-  id="donaciones"
-  aria-labelledby="donaciones-titulo">
+<section class="section participa-donaciones"
+         id="donaciones"
+         aria-labelledby="donaciones-titulo">
 
   <div class="wrap">
 
@@ -1227,9 +1129,7 @@ footer a:hover {
 
 </section>
 
-<!-- ======================================
-     PROPÓSITO Y COMPROMISO
-======================================= -->
+<!-- PROPÓSITO Y COMPROMISO -->
 
 <section class="section light">
 
@@ -1288,9 +1188,7 @@ footer a:hover {
 
 </section>
 
-<!-- ======================================
-     PROCESO DE VINCULACIÓN
-======================================= -->
+<!-- PROCESO DE VINCULACIÓN -->
 
 <section class="section participa-proceso">
 
@@ -1353,9 +1251,7 @@ footer a:hover {
 
 </section>
 
-<!-- ======================================
-     LLAMADO A LA ACCIÓN
-======================================= -->
+<!-- LLAMADO A LA ACCIÓN -->
 
 <section class="section call" id="contacto">
 
@@ -1396,9 +1292,7 @@ footer a:hover {
 
 </main>
 
-<!-- ======================================
-     PIE DE PÁGINA INSTITUCIONAL
-======================================= -->
+<!-- PIE DE PÁGINA -->
 
 <footer>
 
@@ -1410,11 +1304,10 @@ footer a:hover {
 
       <div>
 
-        <img
-          class="footer-logo"
-          src="assets/logo-coindi-oscuro.png"
-          alt="Corporación Insular Digital"
-          loading="lazy">
+        <img class="footer-logo"
+             src="assets/logo-coindi-oscuro.png"
+             alt="Corporación Insular Digital"
+             loading="lazy">
 
         <p>
           Conectamos territorios, fortalecemos comunidades.
@@ -1422,9 +1315,8 @@ footer a:hover {
 
         <p>COINDI</p>
 
-        <nav
-          class="footer-social"
-          aria-label="Redes sociales de COINDI">
+        <nav class="footer-social"
+             aria-label="Redes sociales de COINDI">
 
           <!-- FACEBOOK -->
 
@@ -1438,9 +1330,8 @@ footer a:hover {
                  aria-hidden="true"
                  focusable="false">
 
-              <path
-                fill-rule="evenodd"
-                d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v8z"/>
+              <path fill-rule="evenodd"
+                    d="M14 21v-8h3l.5-4H14V7c0-1 .5-2 2-2h2V2h-3c-4 0-5 2-5 5v2H7v4h3v8z"/>
 
             </svg>
 
@@ -1458,9 +1349,8 @@ footer a:hover {
                  aria-hidden="true"
                  focusable="false">
 
-              <path
-                fill-rule="evenodd"
-                d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z M7 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z M18 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/>
+              <path fill-rule="evenodd"
+                    d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z M7 4a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z M18 5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/>
 
             </svg>
 
@@ -1478,9 +1368,8 @@ footer a:hover {
                  aria-hidden="true"
                  focusable="false">
 
-              <path
-                fill-rule="evenodd"
-                d="M13 2h4c0 3 2 5 5 5v4c-2 0-4-1-5-2v8a6 6 0 1 1-6-6v4a2 2 0 1 0 2 2z"/>
+              <path fill-rule="evenodd"
+                    d="M13 2h4c0 3 2 5 5 5v4c-2 0-4-1-5-2v8a6 6 0 1 1-6-6v4a2 2 0 1 0 2 2z"/>
 
             </svg>
 
@@ -1498,9 +1387,8 @@ footer a:hover {
                  aria-hidden="true"
                  focusable="false">
 
-              <path
-                fill-rule="evenodd"
-                d="M3 4h18q3 0 3 4v8q0 4-3 4H3q-3 0-3-4V8q0-4 3-4z M9 8v8l7-4z"/>
+              <path fill-rule="evenodd"
+                    d="M3 4h18q3 0 3 4v8q0 4-3 4H3q-3 0-3-4V8q0-4 3-4z M9 8v8l7-4z"/>
 
             </svg>
 
@@ -1516,9 +1404,8 @@ footer a:hover {
 
         <h3>Explora</h3>
 
-        <nav
-          class="footer-links"
-          aria-label="Enlaces del pie de página">
+        <nav class="footer-links"
+             aria-label="Enlaces del pie de página">
 
           <a href="conocenos.html">Conócenos</a>
           <a href="programas.html">Programas</a>
@@ -1569,9 +1456,7 @@ footer a:hover {
 
 </footer>
 
-<!-- ======================================
-     JAVASCRIPT
-======================================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
