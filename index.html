@@ -130,6 +130,20 @@ main > .hero:before {
   outline-offset: 4px;
 }
 
+/* POLÍTICA DE PRIVACIDAD */
+
+footer .legal a {
+  color: #D9E7F0;
+  text-decoration: none;
+  transition: color .2s;
+}
+
+footer .legal a:hover,
+footer .legal a:focus-visible {
+  color: #FFBE16;
+  text-decoration: underline;
+}
+
 /* RESPONSIVE */
 
 @media (max-width: 600px) {
@@ -144,6 +158,15 @@ main > .hero:before {
 
   #impacto .experience-copy {
     padding: 20px;
+  }
+
+  footer .legal .legal-separator {
+    display: none;
+  }
+
+  footer .legal .privacy-link {
+    display: block;
+    margin-top: 8px;
   }
 
 }
@@ -1270,18 +1293,28 @@ main > .hero:before {
 
     </div>
 
+    <!-- DERECHOS RESERVADOS Y PRIVACIDAD -->
+
     <div class="legal">
 
       © <span id="anio">2026</span>
       Corporación Insular Digital.
       Todos los derechos reservados.
 
+      <span class="legal-separator" aria-hidden="true">
+        |
+      </span>
+
+      <a class="privacy-link" href="privacidad.html">
+
+        Política de privacidad
+
+      </a>
+
     </div>
 
   </div>
-<a href="privacidad.html">
-  Política de privacidad
-</a>
+
 </footer>
 
 <!-- JAVASCRIPT -->
