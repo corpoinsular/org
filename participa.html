@@ -373,13 +373,34 @@ main > .hero > .wrap {
   color: white;
 }
 
-/* FORMAS DE PARTICIPACIÓN */
+/* NUEVA DISTRIBUCIÓN DE PARTICIPACIÓN */
 
 .participa-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "donaciones voluntariado"
+    "donaciones alianzas"
+    "donaciones comunidad";
+  grid-template-rows: auto auto auto;
   gap: 24px;
   align-items: stretch;
+}
+
+#donaciones {
+  grid-area: donaciones;
+}
+
+#voluntariado {
+  grid-area: voluntariado;
+}
+
+#alianzas {
+  grid-area: alianzas;
+}
+
+#comunidad {
+  grid-area: comunidad;
 }
 
 .participa-card {
@@ -393,6 +414,7 @@ main > .hero > .wrap {
   flex-direction: column;
   align-items: flex-start;
   scroll-margin-top: 12px;
+  min-width: 0;
 }
 
 .participa-card:nth-child(2n) {
@@ -407,9 +429,13 @@ main > .hero > .wrap {
   color: var(--muted);
 }
 
+.participa-card:not(#donaciones) {
+  justify-content: center;
+}
+
 .participa-card .link {
-  margin-top: auto;
-  padding-top: 12px;
+  margin-top: 4px;
+  padding-top: 4px;
 }
 
 .participa-links {
@@ -417,7 +443,7 @@ main > .hero > .wrap {
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
-  margin-top: auto;
+  margin-top: 4px;
 }
 
 .participa-links .link {
@@ -741,7 +767,7 @@ footer a:hover {
   background: #ffffff0d;
 }
 
-/* DISEÑO RESPONSIVE */
+/* TABLET */
 
 @media (max-width: 850px) {
 
@@ -756,6 +782,17 @@ footer a:hover {
 
   .split {
     gap: 28px;
+  }
+
+  .participa-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "donaciones"
+      "voluntariado"
+      "alianzas"
+      "comunidad";
+    grid-template-rows: auto;
+    gap: 20px;
   }
 
   .footer-grid {
@@ -794,6 +831,8 @@ footer a:hover {
   }
 
 }
+
+/* CELULAR */
 
 @media (max-width: 600px) {
 
@@ -844,7 +883,6 @@ footer a:hover {
   }
 
   .split,
-  .participa-grid,
   .participa-steps,
   .footer-grid {
     grid-template-columns: 1fr;
@@ -943,13 +981,9 @@ footer a:hover {
       aria-label="Navegación principal">
 
       <a href="index.html">Inicio</a>
-
       <a href="conocenos.html">Conócenos</a>
-
       <a href="programas.html">Programas</a>
-
       <a href="INSU.html">INSU</a>
-
       <a href="servicios.html">Servicios</a>
 
       <a class="btn yellow"
@@ -1000,15 +1034,13 @@ footer a:hover {
 
       <div class="actions">
 
-        <a class="btn yellow"
-           href="#formas">
+        <a class="btn yellow" href="#formas">
 
           Conoce cómo participar
 
         </a>
 
-        <a class="btn white-outline"
-           href="#donaciones">
+        <a class="btn white-outline" href="#donaciones">
 
           Haz una donación
 
@@ -1022,7 +1054,7 @@ footer a:hover {
 
 </section>
 
-<!-- CUATRO FORMAS DE PARTICIPAR -->
+<!-- FORMAS DE PARTICIPAR -->
 
 <section class="section" id="formas">
 
@@ -1054,7 +1086,7 @@ footer a:hover {
 
     <div class="participa-grid">
 
-      <!-- 1. DONACIONES -->
+      <!-- DONACIONES -->
 
       <article class="card participa-card"
                id="donaciones">
@@ -1087,7 +1119,7 @@ footer a:hover {
 
         </p>
 
-        <!-- INFORMACIÓN BANCARIA -->
+        <!-- DATOS BANCARIOS -->
 
         <div class="bank-box">
 
@@ -1147,11 +1179,7 @@ footer a:hover {
 
                 </svg>
 
-                <span id="texto-copiar">
-
-                  Copiar
-
-                </span>
+                <span id="texto-copiar">Copiar</span>
 
               </button>
 
@@ -1170,8 +1198,6 @@ footer a:hover {
             aria-live="polite"></p>
 
         </div>
-
-        <!-- FORMULARIO ÚNICO DE DONACIONES -->
 
         <a
           class="btn dark donation-button"
@@ -1203,7 +1229,7 @@ footer a:hover {
 
       </article>
 
-      <!-- 2. VOLUNTARIADO -->
+      <!-- VOLUNTARIADO -->
 
       <article class="card participa-card"
                id="voluntariado">
@@ -1236,14 +1262,6 @@ footer a:hover {
 
         </p>
 
-        <p>
-
-          Tu experiencia puede contribuir al aprendizaje,
-          la creatividad y el fortalecimiento
-          de las capacidades de nuestra gente.
-
-        </p>
-
         <a
           class="link"
           href="https://docs.google.com/forms/d/e/1FAIpQLSfBfw24AiHvRMyrZfvtTn_sMjwPyWEuSKkuL_PSd1KA7IO-6g/viewform?usp=header"
@@ -1256,7 +1274,7 @@ footer a:hover {
 
       </article>
 
-      <!-- 3. ALIANZAS Y COOPERACIÓN -->
+      <!-- ALIANZAS Y COOPERACIÓN -->
 
       <article class="card participa-card"
                id="alianzas">
@@ -1314,7 +1332,7 @@ footer a:hover {
 
       </article>
 
-      <!-- 4. PROGRAMAS SOCIALES -->
+      <!-- PROGRAMAS SOCIALES -->
 
       <article class="card participa-card"
                id="comunidad">
@@ -1403,8 +1421,7 @@ footer a:hover {
 
       </p>
 
-      <a class="link"
-         href="programas.html">
+      <a class="link" href="programas.html">
 
         Conoce nuestros programas →
 
@@ -1434,14 +1451,12 @@ footer a:hover {
 
         Promovemos una relación responsable y transparente
         con quienes deciden apoyar nuestros procesos.
-
         Puedes solicitar información sobre el destino
         de tu aporte a través de nuestros canales institucionales.
 
       </p>
 
-      <a class="link"
-         href="conocenos.html">
+      <a class="link" href="conocenos.html">
 
         Conoce la Corporación →
 
@@ -1481,11 +1496,7 @@ footer a:hover {
 
         <span class="participa-num">01</span>
 
-        <h3>
-
-          Elige cómo aportar
-
-        </h3>
+        <h3>Elige cómo aportar</h3>
 
         <p>
 
@@ -1500,11 +1511,7 @@ footer a:hover {
 
         <span class="participa-num">02</span>
 
-        <h3>
-
-          Registra tu interés
-
-        </h3>
+        <h3>Registra tu interés</h3>
 
         <p>
 
@@ -1519,11 +1526,7 @@ footer a:hover {
 
         <span class="participa-num">03</span>
 
-        <h3>
-
-          Articulemos acciones
-
-        </h3>
+        <h3>Articulemos acciones</h3>
 
         <p>
 
@@ -1567,8 +1570,7 @@ footer a:hover {
 
     <div class="actions">
 
-      <a class="btn yellow"
-         href="#formas">
+      <a class="btn yellow" href="#formas">
 
         Elige cómo participar
 
@@ -1596,8 +1598,6 @@ footer a:hover {
   <div class="wrap">
 
     <div class="footer-grid">
-
-      <!-- IDENTIDAD INSTITUCIONAL -->
 
       <div>
 
@@ -1629,10 +1629,8 @@ footer a:hover {
             aria-label="Facebook de COINDI"
             title="Facebook">
 
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false">
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
 
               <path
                 fill-rule="evenodd"
@@ -1651,10 +1649,8 @@ footer a:hover {
             aria-label="Instagram de COINDI"
             title="Instagram">
 
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false">
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
 
               <path
                 fill-rule="evenodd"
@@ -1673,10 +1669,8 @@ footer a:hover {
             aria-label="TikTok de COINDI"
             title="TikTok">
 
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false">
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
 
               <path
                 fill-rule="evenodd"
@@ -1695,10 +1689,8 @@ footer a:hover {
             aria-label="YouTube de COINDI"
             title="YouTube">
 
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false">
+            <svg viewBox="0 0 24 24"
+                 aria-hidden="true">
 
               <path
                 fill-rule="evenodd"
@@ -1722,41 +1714,12 @@ footer a:hover {
           class="footer-links"
           aria-label="Enlaces del pie de página">
 
-          <a href="conocenos.html">
-
-            Conócenos
-
-          </a>
-
-          <a href="programas.html">
-
-            Programas
-
-          </a>
-
-          <a href="INSU.html">
-
-            INSU
-
-          </a>
-
-          <a href="index.html#impacto">
-
-            Experiencias y avances
-
-          </a>
-
-          <a href="servicios.html">
-
-            Servicios
-
-          </a>
-
-          <a href="participa.html#formas">
-
-            Participa
-
-          </a>
+          <a href="conocenos.html">Conócenos</a>
+          <a href="programas.html">Programas</a>
+          <a href="INSU.html">INSU</a>
+          <a href="index.html#impacto">Experiencias y avances</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="participa.html#formas">Participa</a>
 
         </nav>
 
@@ -1766,11 +1729,7 @@ footer a:hover {
 
       <div>
 
-        <h3>
-
-          Contacto institucional
-
-        </h3>
+        <h3>Contacto institucional</h3>
 
         <p>
 
@@ -1833,10 +1792,7 @@ function abrir(estado) {
 
   menu.classList.toggle('open', estado);
 
-  boton.setAttribute(
-    'aria-expanded',
-    String(estado)
-  );
+  boton.setAttribute('aria-expanded', String(estado));
 
   boton.setAttribute(
     'aria-label',
@@ -1889,7 +1845,7 @@ document.addEventListener('keydown', e => {
 window.matchMedia('(max-width:600px)')
   .addEventListener('change', () => abrir(false));
 
-/* COPIAR NÚMERO DE CUENTA */
+/* COPIAR CUENTA BANCARIA */
 
 const copiarCuenta =
   document.getElementById('copiar-cuenta');
@@ -1919,7 +1875,6 @@ copiarCuenta.addEventListener('click', async () => {
     setTimeout(() => {
 
       textoCopiar.textContent = 'Copiar';
-
       estadoCopia.textContent = '';
 
     }, 3000);
@@ -1935,7 +1890,6 @@ copiarCuenta.addEventListener('click', async () => {
     if (seleccion) {
 
       seleccion.removeAllRanges();
-
       seleccion.addRange(rango);
 
     }
